@@ -1,0 +1,17 @@
+{
+  "name": "workers",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "node benchmark.js",
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "autocannon": "^8.0.0",
+    "express": "^5.2.1",
+    "piscina": "^5.1.4"
+  }
+}
